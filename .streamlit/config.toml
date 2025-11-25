@@ -1,0 +1,14 @@
+[theme]
+# Cor principal para elementos interativos (botões, sliders, etc.)
+primaryColor="#FFFFFF"
+
+# Cor de fundo principal
+backgroundColor="#000000"
+
+# Cor de fundo secundária (para a sidebar)
+secondaryBackgroundColor="#1C1C1C"
+
+# Cor do texto
+textColor="#FAFAFA"
+
+font="sans serif"
